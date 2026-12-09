@@ -1,0 +1,15 @@
+# Data dan berkas lokal — jangan pernah masuk ke repositori.
+data.db
+data.db-journal
+pengaturan.json
+tracking.json
+data/
+berkas/
+pdf/
+laporan/
+__pycache__/
+*.pyc
+*.bak*
+.env
+Thumbs.db
+.DS_Store

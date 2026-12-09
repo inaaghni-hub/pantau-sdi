@@ -1,0 +1,78 @@
+{
+ "profil": [
+  {
+   "bentuk": [
+    "Artikel Jurnal"
+   ],
+   "catatan": "CONTOH FIKTIF — ganti dengan data pemustaka Anda sendiri.",
+   "context": [
+    "literasi",
+    "digital",
+    "informasi",
+    "pustaka"
+   ],
+   "email": "contoh@pustaka.example",
+   "exclude_title": [
+    "elementary school",
+    "high school"
+   ],
+   "generic": [
+    "literacy",
+    "literasi"
+   ],
+   "id": "contoh-literasi-digital",
+   "nama": "Contoh Pustakawan",
+   "pantau": true,
+   "queries": [
+    "digital literacy",
+    "literasi digital",
+    "information literacy"
+   ],
+   "since": "2025-01-01",
+   "strong": [
+    "digital literacy",
+    "literasi digital",
+    "information literacy",
+    "kecakapan informasi"
+   ],
+   "subjek": "Literasi Digital",
+   "topik": "literasi digital dan kecakapan informasi"
+  },
+  {
+   "bentuk": [
+    "Buku"
+   ],
+   "catatan": "CONTOH FIKTIF — ganti dengan data pemustaka Anda sendiri.",
+   "context": [
+    "remaja",
+    "adolescent",
+    "mental",
+    "sekolah",
+    "school"
+   ],
+   "email": "contoh-guru@sekolah.example",
+   "exclude_title": [],
+   "generic": [
+    "mental health",
+    "kesehatan mental"
+   ],
+   "id": "contoh-kesehatan-mental-remaja",
+   "nama": "Contoh Guru BK",
+   "pantau": true,
+   "queries": [
+    "adolescent mental health",
+    "kesehatan mental remaja",
+    "school counseling"
+   ],
+   "since": "2025-01-01",
+   "strong": [
+    "adolescent mental health",
+    "kesehatan mental remaja",
+    "school counseling",
+    "konseling sekolah"
+   ],
+   "subjek": "Kesehatan Mental Remaja",
+   "topik": "kesehatan mental remaja dan konseling sekolah"
+  }
+ ]
+}

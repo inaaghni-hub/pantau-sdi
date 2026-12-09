@@ -1,0 +1,15 @@
+[Unit]
+Description=Pantau Artikel SDI (web tim)
+After=network.target
+
+[Service]
+# %h = folder home pengguna yang menjalankan layanan ini.
+# Ganti "pantau-sdi" dengan nama folder tempat Anda meletakkan aplikasi ini.
+WorkingDirectory=%h/pantau-sdi
+ExecStart=/usr/bin/python3 app.py
+Restart=on-failure
+RestartSec=5
+Environment=PANTAU_PORT=8791
+
+[Install]
+WantedBy=default.target
